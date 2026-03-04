@@ -34,7 +34,7 @@ The following **additional** features are implemented:
 
 Here's a walkthrough of implemented required features:
 
-<img src='https://imgur.com/gallery/halal-BlRpDQp' title='Video Walkthrough' width='20px' alt='Video Walkthrough'/>
+<img src='https://i.imgur.com/PvPF13U.mp4' title='Video Walkthrough' width='20px' alt='Video Walkthrough'/>
 
 
 GIF created with ScreenToGIF
