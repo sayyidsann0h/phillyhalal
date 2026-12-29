@@ -1,7 +1,7 @@
-**Philly Area Halal Restaurant**
+**Philly Area Halal Restaurant List**
 
-**This web app: **This web app is an app showing 10 Halal Restaurants in the Delaware Valley; there are 6 restaurants in Philly and 4 restaurants in Delaware County.**
-## Required Features
+**This web app is an app showing 10 Halal Restaurants in the Delaware Valley; there are 6 restaurants in Philly and 4 restaurants in Delaware County.**
+
 
 ## Video Walkthrough
 
