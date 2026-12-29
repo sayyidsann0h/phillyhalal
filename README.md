@@ -1,34 +1,7 @@
-# Web Development Project 1 - Philly Area Halal Restaurant**
+**Philly Area Halal Restaurant**
 
-Submitted by: **Sayyid Sannoh**
-
-This web app: **This web app is a app showing 10 Halal Restaurants in the Delaware Valley, there are 6 restaurants in Philly and 4 restaurants in Delaware County.**
-
-Time spent: **24** hours spent in total
-
+**This web app: **This web app is an app showing 10 Halal Restaurants in the Delaware Valley; there are 6 restaurants in Philly and 4 restaurants in Delaware County.**
 ## Required Features
-
-The following **required** functionality is completed:
-
-- [X] **The app has a cohesive, unique theme for events or resources relevant to a specific community**
-  - [X] Header/title describing the theme is displayed
-- [X] **At least 10 unique events or resources are displayed in a responsive card format**
-  - [X] There are at least 10 cards displayed 
-  - [X] The cards should be displayed in an organized format (ex. a grid, or in one line)
-  - [X] Each card should include some information about the event or resource
-
-
-The following **optional** features are implemented:
-
-- [X] Buttons or links to a related resources are on each card component
-  - [X] All cards have buttons or links in addition to text
-- [ ] The site is responsive for both desktop and mobile formats
-  - [ ] Web app is shown in a mobile format
-  - [ ] **Video Walkthrough Special Instructions**: To ease the grading process, please use Chrome Developer Tools' "Toggle Device" button to demonstrate that your web application's responsiveness in both a desktop *and* a mobile format. Detailed instructions can be found below this stretch feature on the project page. 
-
-The following **additional** features are implemented:
-
-* [ ] List anything else that you added to improve the site's functionality!
 
 ## Video Walkthrough
 
@@ -39,7 +12,7 @@ Here's a walkthrough of implemented required features:
 
 GIF created with ScreenToGIF
 
-The main challenge I encountered while making this app was figuring out what color I should make the background of the cards, and I ultimately decided on making them gold/yellow.
+The main challenge I encountered while making this app was deciding what color to make the card backgrounds, and I ultimately chose gold/yellow.
 
 ## License
 
